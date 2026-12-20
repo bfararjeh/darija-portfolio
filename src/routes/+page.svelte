@@ -4,7 +4,7 @@
 	import Instagram from '#lib/icons/Instagram.svelte';
 	import Mail from '#lib/icons/Mail.svelte'
 
-	const hero = { src: 'photos/darija.jpg', alt: 'Describe the photo for screen readers' };
+	const hero = { src: 'photos/darija.jpg', alt: 'Darija Gaivenyté' };
 	const instagram = { label: '@dariute', url: 'https://instagram.com/dariute' };
 
 	const photos = [
