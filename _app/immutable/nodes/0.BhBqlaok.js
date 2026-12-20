@@ -1,0 +1,1 @@
+import{F as e,O as t,a as n,b as r,p as i,s as a,v as o,y as s}from"../chunks/mG4VqCPP.js";var c=new URL(`../assets/favicon.CLF1WEPU.ico`,import.meta.url).href,l=r(`<link rel="icon"/>`);function u(r,u){var d=s();a(`12qhfyh`,t=>{var r=l();e(()=>n(r,`href`,c)),o(t,r)});var f=t(d);i(f,()=>u.children),o(r,d)}export{u as component};
